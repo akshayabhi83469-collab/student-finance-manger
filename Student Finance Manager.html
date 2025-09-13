@@ -1,0 +1,500 @@
+
+<!-- saved from url=(0056)file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body>!DOCTYPE html&gt;
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Finance Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            color: #333;
+        }
+        .navbar {
+            background-color: #004080;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .dashboard {
+            padding: 20px;
+        }
+        .balance {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .categories {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .category {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex: 1;
+            text-align: center;
+        }
+        .chart {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .alerts {
+            background-color: #ffe6e6;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            color: #cc0000;
+        }
+        .goals {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .progress-bar {
+            background-color: #e0e0e0;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 20px;
+        }
+        .progress {
+            background-color: #004080;
+            height: 20px;
+            width: 80%;
+        }
+        .add-expense {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .add-expense input, .add-expense button {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        .add-expense button {
+            background-color: #004080;
+            color: white;
+            cursor: pointer;
+        }
+        .footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            color: #777;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+
+
+
+    <div class="navbar">
+        <div class="logo">💰 Student Finance Manager</div>
+        <div class="nav-links">
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Dashboard</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Transactions</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Goals</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Settings</a>
+        </div>
+    </div>
+
+    <div class="dashboard">
+        <div class="balance">Total Balance: $1500</div>
+
+        <div class="categories">
+            <div class="category">Food<br>$300</div>
+            <div class="category">Rent<br>$700</div>
+            <div class="category">Entertainment<br>$150</div>
+        </div>
+
+        <div class="chart">
+            <h3>Predictive Spending</h3>
+            <p>[Chart Placeholder]</p>
+        </div>
+
+        <div class="alerts">
+            ⚠ You might exceed your budget this month!
+        </div>
+
+        <div class="goals">
+            <h3>Save $500</h3>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <p>80% completed</p>
+        </div>
+
+        <div class="add-expense">
+            <input type="text" id="expenseName" placeholder="Enter expense name">
+            <input type="text" id="expenseAmount" placeholder="Amount">
+            <button onclick="addExpense()">Add</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        Support • Terms &amp; Conditions • © 2025
+    </div>
+
+    <script>
+        function addExpense() {
+            const name = document.getElementById('expenseName').value;
+            const amount = document.getElementById('expenseAmount').value;
+            if (!name || !amount) {
+                alert('Please enter both name and amount');
+                return;
+            }
+            alert(Expense added: ${name} - $${amount});
+            document.getElementById('expenseName').value = '';
+            document.getElementById('expenseAmount').value = '';
+        }
+    </script>
+
+
+
+
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Finance Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            color: #333;
+        }
+        .navbar {
+            background-color: #004080;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .dashboard {
+            padding: 20px;
+        }
+        .balance {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .categories {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .category {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex: 1;
+            text-align: center;
+        }
+        .chart {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .alerts {
+            background-color: #ffe6e6;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            color: #cc0000;
+        }
+        .goals {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .progress-bar {
+            background-color: #e0e0e0;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 20px;
+        }
+        .progress {
+            background-color: #004080;
+            height: 20px;
+            width: 80%;
+        }
+        .add-expense {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .add-expense input, .add-expense button {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        .add-expense button {
+            background-color: #004080;
+            color: white;
+            cursor: pointer;
+        }
+        .footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            color: #777;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+
+
+
+    <div class="navbar">
+        <div class="logo">💰 Student Finance Manager</div>
+        <div class="nav-links">
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Dashboard</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Transactions</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Goals</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Settings</a>
+        </div>
+    </div>
+
+    <div class="dashboard">
+        <div class="balance">Total Balance: $1500</div>
+
+        <div class="categories">
+            <div class="category">Food<br>$300</div>
+            <div class="category">Rent<br>$700</div>
+            <div class="category">Entertainment<br>$150</div>
+        </div>
+
+        <div class="chart">
+            <h3>Predictive Spending</h3>
+            <p>[Chart Placeholder]</p>
+        </div>
+
+        <div class="alerts">
+            ⚠ You might exceed your budget this month!
+        </div>
+
+        <div class="goals">
+            <h3>Save $500</h3>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <p>80% completed</p>
+        </div>
+
+        <div class="add-expense">
+            <input type="text" id="expenseName" placeholder="Enter expense name">
+            <input type="text" id="expenseAmount" placeholder="Amount">
+            <button onclick="addExpense()">Add</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        Support • Terms &amp; Conditions • © 2025
+    </div>
+
+    <script>
+        function addExpense() {
+            const name = document.getElementById('expenseName').value;
+            const amount = document.getElementById('expenseAmount').value;
+            if (!name || !amount) {
+                alert('Please enter both name and amount');
+                return;
+            }
+            alert(Expense added: ${name} - $${amount});
+            document.getElementById('expenseName').value = '';
+            document.getElementById('expenseAmount').value = '';
+        }
+    </script>
+
+
+
+
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Finance Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            color: #333;
+        }
+        .navbar {
+            background-color: #004080;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .dashboard {
+            padding: 20px;
+        }
+        .balance {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .categories {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .category {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex: 1;
+            text-align: center;
+        }
+        .chart {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .alerts {
+            background-color: #ffe6e6;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            color: #cc0000;
+        }
+        .goals {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .progress-bar {
+            background-color: #e0e0e0;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 20px;
+        }
+        .progress {
+            background-color: #004080;
+            height: 20px;
+            width: 80%;
+        }
+        .add-expense {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .add-expense input, .add-expense button {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        .add-expense button {
+            background-color: #004080;
+            color: white;
+            cursor: pointer;
+        }
+        .footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            color: #777;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+
+
+
+    <div class="navbar">
+        <div class="logo">💰 Student Finance Manager</div>
+        <div class="nav-links">
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Dashboard</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Transactions</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Goals</a>
+            <a href="file:///C:/Users/AKSHAYRAO/Downloads/akshay.project.html#">Settings</a>
+        </div>
+    </div>
+
+    <div class="dashboard">
+        <div class="balance">Total Balance: $1500</div>
+
+        <div class="categories">
+            <div class="category">Food<br>$300</div>
+            <div class="category">Rent<br>$700</div>
+            <div class="category">Entertainment<br>$150</div>
+        </div>
+
+        <div class="chart">
+            <h3>Predictive Spending</h3>
+            <p>[Chart Placeholder]</p>
+        </div>
+
+        <div class="alerts">
+            ⚠ You might exceed your budget this month!
+        </div>
+
+        <div class="goals">
+            <h3>Save $500</h3>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <p>80% completed</p>
+        </div>
+
+        <div class="add-expense">
+            <input type="text" id="expenseName" placeholder="Enter expense name">
+            <input type="text" id="expenseAmount" placeholder="Amount">
+            <button onclick="addExpense()">Add</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        Support • Terms &amp; Conditions • © 2025
+    </div>
+
+    <script>
+        function addExpense() {
+            const name = document.getElementById('expenseName').value;
+            const amount = document.getElementById('expenseAmount').value;
+            if (!name || !amount) {
+                alert('Please enter both name and amount');
+                return;
+            }
+            alert(Expense added: ${name} - $${amount});
+            document.getElementById('expenseName').value = '';
+            document.getElementById('expenseAmount').value = '';
+        }
+    </script>
+
+
+</body></html>
